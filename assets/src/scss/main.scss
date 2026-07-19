@@ -1,0 +1,36 @@
+// ============================================
+// Main SCSS File
+// ============================================
+
+// Configuration
+@import 'config/variables';
+@import 'config/mixins';
+@import 'config/functions';
+
+// Base
+@import 'base/reset';
+@import 'base/typography';
+@import 'base/utilities';
+
+// Layout
+@import 'layout/grid';
+@import 'layout/header';
+@import 'layout/footer';
+@import 'layout/sidebar';
+
+// Components
+@import 'components/buttons';
+@import 'components/forms';
+@import 'components/cards';
+@import 'components/navigation';
+@import 'components/modal';
+@import 'components/pagination';
+
+// Pages
+@import 'pages/home';
+@import 'pages/portfolio';
+@import 'pages/blog';
+@import 'pages/contact';
+
+// Vendors
+@import 'vendors/lightbox';
